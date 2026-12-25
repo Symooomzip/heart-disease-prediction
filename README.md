@@ -23,8 +23,8 @@ A comprehensive Streamlit web application for heart disease prediction and analy
 1. **Clone the repository**
 
    ```bash
-   git clone <your-repo-url>
-   cd projet
+   git clone https://github.com/Symooomzip/heart-disease-prediction.git
+   cd heart-disease-prediction
    ```
 
 2. **Create virtual environment**
@@ -61,7 +61,7 @@ A comprehensive Streamlit web application for heart disease prediction and analy
 ## 📁 Project Structure
 
 ```
-projet/
+heart-disease-prediction/
 ├── app.py                      # Main Streamlit application
 ├── home.py                     # Home page with Q&A
 ├── cleaning.py                 # Data cleaning functions
